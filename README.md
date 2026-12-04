@@ -2,7 +2,7 @@
 
 > *"Getting friends for your neighbor's chihuahua with separation anxiety."*
 >
-> — Nikola Hristow
+> — Nikola Hristov
 
 Open science for understanding dogs with AI. An open dataset of dog vocalizations with real-world
 context, plus open models and tools, built in public with dog owners, researchers, and developers.
