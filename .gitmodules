@@ -1,0 +1,12 @@
+[submodule "collect"]
+	path = collect
+	url = https://github.com/verdantbloom/openbark-collect.git
+[submodule "dataset"]
+	path = dataset
+	url = https://github.com/verdantbloom/openbark-dataset.git
+[submodule "models"]
+	path = models
+	url = https://github.com/verdantbloom/openbark-models.git
+[submodule "site"]
+	path = site
+	url = https://github.com/verdantbloom/openbark-site.git
