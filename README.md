@@ -17,10 +17,16 @@ This is the umbrella repo. Each component is a git submodule:
     # pull latest of every component:  git submodule update --remote
 
 ## Principles
-- Open: code Apache-2.0, data CC-BY-4.0, open weights.
+- Open: code 0BSD OR MIT OR Apache-2.0; data and weights CC0-1.0.
 - Honest: we predict likely context; we do not "translate" dogs.
 - Welfare first: never provoke or distress a dog for a recording.
 - Privacy: no location data, human speech filtered, deletions honored.
 - Reproducible: versioned data, splits by dog, published evals.
 
 See [ROADMAP.md](ROADMAP.md), [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md).
+
+## License
+
+Code is triple-licensed: **0BSD OR MIT OR Apache-2.0**. Pick whichever you like.
+See `LICENSE-0BSD`, `LICENSE-MIT`, `LICENSE-APACHE`.
+Data and model weights: **CC0-1.0** (public domain). Citation appreciated, not required.
